@@ -1,0 +1,88 @@
+body {
+    text-align: center;
+    background:linear-gradient(rgb(0, 0, 0));
+    color: rgb(253, 250, 250);
+}
+
+body:hover {
+    background-color: rgb(255, 255, 255);
+}
+
+h1 {
+    color: aqua;
+}
+h3{
+    color: black;
+}
+
+h3:hover{
+    color: white;
+}
+
+img{
+    opacity: 0.75;
+}
+img:hover{
+    opacity: 1;
+    border: 2px yellow solid;
+    zoom: 3 !important;
+}
+#link {
+    width: 20%;
+    height: 10%;
+}
+
+#armario {
+    width: 10%;
+    height: 10%;
+}
+
+#resp {
+    width: 20%;
+    height: 20%;
+}
+
+#supino {
+    width: 25%;
+    height: 25%;
+}
+
+#spino {
+    width: 30%;
+    height: 30%;
+}
+
+#rayquaza {
+    width: 30%;
+    height: 30%;
+}
+
+#megumi {
+    width: 30%;
+    height: 30%;
+}
+
+#neymar {
+    width: 20%;
+    height: 20%;
+}
+
+#miku {
+    width: 20%;
+    height: 20%;
+}
+
+#erro {
+    width: 20%;
+    height: 20%;
+}
+
+#mudar {
+    width: 40%;
+    height: 40%;
+}
+
+#rezero {
+    width: 30%;
+    height: 30%;
+}
